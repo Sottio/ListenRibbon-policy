@@ -3,7 +3,7 @@
 **Effective November 29, 2026**  
 **Developer: Sottio Studio**
 
-ListenRibbon, formerly Caststride, is a podcast and audiobook player. Sottio Studio does not operate an account, cloud sync, advertising, or analytics backend for ListenRibbon.
+ListenRibbon is a podcast and audiobook player. Sottio Studio does not operate an account, cloud sync, advertising, or analytics backend for ListenRibbon.
 
 ## Data on your device
 
